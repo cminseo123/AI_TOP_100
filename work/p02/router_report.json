@@ -1,0 +1,12 @@
+{
+  "problem_id": "p02",
+  "inventory_count": 0,
+  "suffix_summary": {},
+  "classification": {
+    "status": "pending_input",
+    "problem_type": "unknown",
+    "template": "unknown",
+    "reason": "raw/p02/ is missing or empty"
+  },
+  "files": []
+}
